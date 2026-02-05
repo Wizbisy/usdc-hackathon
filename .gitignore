@@ -1,0 +1,5 @@
+node_modules/
+.env
+*.log
+deployment.json
+demo-tx.json
